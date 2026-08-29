@@ -3,11 +3,10 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import {
   ArrowDownToLine,
   CheckCircle,
+  Infinity,
+  Lock,
   Shield,
   Star,
-  Lock,
-  ReplyIcon,
-  Infinity,
 } from "lucide-react";
 import Link from "next/link";
 

@@ -1,3 +1,6 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
+
+// i stopped here 02:34
 if (!Array.prototype.toSorted) {
   (Array.prototype as any).toSorted = function (compareFn?: any) {
     return [...this].sort(compareFn);

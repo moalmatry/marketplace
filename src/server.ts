@@ -1,15 +1,13 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
+import express from "express";
+import { getPayloadClient } from "./get-payload";
+import { nextApp, nextHandler } from "./next-utils";
 
-// i stopped here 02:34
 if (!Array.prototype.toSorted) {
   (Array.prototype as any).toSorted = function (compareFn?: any) {
     return [...this].sort(compareFn);
   };
 }
-
-import express from "express";
-import { getPayloadClient } from "./get-payload";
-import { nextApp, nextHandler } from "./next-utils";
 
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
